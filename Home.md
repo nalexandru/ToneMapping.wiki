@@ -1,26 +1,14 @@
-# ToneMapping
-Daz Studio Tone Mapping Plugin
-Adds some filmic tone mapping operators to Daz Studio.
+Daz Studio plugin to add some filmic tone mapping operators.
 
-The plugin has been tested with Daz Studio 4.15.0.2 64bit on Windows 7. macOS is not supported.
+The supported operators are: ACES, Uncharted 2, Hejl-Richard and Reinhard.
 
-## Building
-* Open ToneMapping.sln and build it with Visual Studio 2010. Newer versions of Visual Studio will cause the plugin to crash due to STL differences.
+## System Requirements
+* Microsoft Windows 7 or newer.
+* 64-bit x86 CPU (Intel or AMD).
+* Daz Studio 4.5 64-bit. The plugin has been tested with Daz Studio 4.15.0.2 but the SDK hasn't changed since the 4.5 release, so it should work with 4.5 and up.
 
-## Installation
-* Copy ToneMapping.dll into C:\Program Files\DAZ 3D\DAZStudio4\plugins
-
-## Usage
-* Enable the Beauty canvas before rendering
-	- Render Settings > Advanced > Canvases
-* After the render is complete go to Render > Tone Mapping
-* Click "Load Image" and select the Beauty canvas EXR
-* Select the tone mapping operator and adjust the exposure as desired
-* Save the image
-
-## 3rd Party Libraries
-* tinyexr https://github.com/syoyo/tinyexr
-* stb_image_write https://github.com/nothings/stb
-
-## Credits 
-Based on http://filmicworlds.com/blog/filmic-tonemapping-operators/ and https://github.com/KhronosGroup/glTF-Sample-Viewer
+## Roadmap
+[ ] Improve UI
+[ ] Automatically load EXR after the render completes
+[ ] macOS support (Catalina and earlier, because Daz Studio doesn't currently work on Big Sur)
+[ ] GPU acceleration
