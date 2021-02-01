@@ -6,9 +6,10 @@ The supported operators are: ACES, Uncharted 2, Hejl-Richard and Reinhard.
 Daz Render with ACES tone mapping
 
 ## System Requirements
-* Microsoft Windows 7 or newer.
-* 64-bit x86 CPU (Intel or AMD).
-* Daz Studio 4.5 64-bit. The plugin has been tested with Daz Studio 4.15.0.2 but the SDK hasn't changed since the 4.5 release, so it should work with 4.5 and up.
+* Microsoft Windows 7 or newer
+* 64-bit x86 CPU (Intel or AMD)
+* Daz Studio 4.5 64-bit or newer
+  - The plugin has been tested with Daz Studio 4.15.0.2 but the SDK hasn't changed since the 4.5 release, so it should work with 4.5 and up.
 
 ## Roadmap
 * [ ] Improve UI
