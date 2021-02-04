@@ -6,7 +6,7 @@ The supported operators are: ACES, Uncharted 2, Hejl-Richard and Reinhard.
 Daz Render with ACES tone mapping
 
 ## System Requirements
-* Microsoft Windows 7 or newer
+* Microsoft Windows 7 64-bit or newer / Mac OS X 10.6 - 10.15
 * 64-bit x86 CPU (Intel or AMD)
 * Daz Studio 4.5 64-bit or newer
   - The plugin has been tested with Daz Studio 4.15.0.2 but the SDK hasn't changed since the 4.5 release, so it should work with 4.5 and up.
@@ -14,5 +14,5 @@ Daz Render with ACES tone mapping
 ## Roadmap
 * [ ] Improve UI
 * [ ] Automatically load EXR after the render completes
-* [ ] macOS support (Catalina and earlier, because Daz Studio doesn't currently work on Big Sur)
+* [x] macOS support (Catalina and earlier, because Daz Studio doesn't currently work on Big Sur)
 * [ ] GPU acceleration
